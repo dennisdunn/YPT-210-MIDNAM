@@ -1,0 +1,1733 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE MIDINameDocument PUBLIC "-//MIDI Manufacturers Association//DTD MIDINameDocument 1.0//EN" "http://www.midi.org/dtds/MIDINameDocument10.dtd">
+<!--
+  Yamaha YPT-210 / PSR-E213
+
+  Each PatchBank is exactly one MIDI bank (MSB/LSB pair). Do not split a bank
+  into several PatchBanks by category: Ardour's patch selector looks banks up
+  by number, so only one PatchBank per number can be reached.
+
+  Patch names start with the voice number shown on the keyboard's display.
+-->
+<MIDINameDocument>
+  <Author>Dennis Dunn</Author>
+  <MasterDeviceNames>
+    <Manufacturer>Yamaha</Manufacturer>
+    <Model>YPT-210</Model>
+    <Model>PSR-E213</Model>
+    <CustomDeviceMode Name="Default">
+      <ChannelNameSetAssignments>
+        <ChannelNameSetAssign Channel="1" NameSet="Voices"/>
+        <ChannelNameSetAssign Channel="2" NameSet="Voices"/>
+        <ChannelNameSetAssign Channel="3" NameSet="Voices"/>
+        <ChannelNameSetAssign Channel="4" NameSet="Voices"/>
+        <ChannelNameSetAssign Channel="5" NameSet="Voices"/>
+        <ChannelNameSetAssign Channel="6" NameSet="Voices"/>
+        <ChannelNameSetAssign Channel="7" NameSet="Voices"/>
+        <ChannelNameSetAssign Channel="8" NameSet="Voices"/>
+        <ChannelNameSetAssign Channel="9" NameSet="Voices"/>
+        <ChannelNameSetAssign Channel="10" NameSet="Drum Kits"/>
+        <ChannelNameSetAssign Channel="11" NameSet="Voices"/>
+        <ChannelNameSetAssign Channel="12" NameSet="Voices"/>
+        <ChannelNameSetAssign Channel="13" NameSet="Voices"/>
+        <ChannelNameSetAssign Channel="14" NameSet="Voices"/>
+        <ChannelNameSetAssign Channel="15" NameSet="Voices"/>
+        <ChannelNameSetAssign Channel="16" NameSet="Voices"/>
+      </ChannelNameSetAssignments>
+    </CustomDeviceMode>
+    <ChannelNameSet Name="Voices">
+      <AvailableForChannels>
+        <AvailableChannel Channel="1" Available="true"/>
+        <AvailableChannel Channel="2" Available="true"/>
+        <AvailableChannel Channel="3" Available="true"/>
+        <AvailableChannel Channel="4" Available="true"/>
+        <AvailableChannel Channel="5" Available="true"/>
+        <AvailableChannel Channel="6" Available="true"/>
+        <AvailableChannel Channel="7" Available="true"/>
+        <AvailableChannel Channel="8" Available="true"/>
+        <AvailableChannel Channel="9" Available="true"/>
+        <AvailableChannel Channel="10" Available="false"/>
+        <AvailableChannel Channel="11" Available="true"/>
+        <AvailableChannel Channel="12" Available="true"/>
+        <AvailableChannel Channel="13" Available="true"/>
+        <AvailableChannel Channel="14" Available="true"/>
+        <AvailableChannel Channel="15" Available="true"/>
+        <AvailableChannel Channel="16" Available="true"/>
+      </AvailableForChannels>
+      <UsesControlNameList Name="Controls"/>
+      <PatchBank Name="001 Grand Piano1">
+        <MIDICommands>
+          <ControlChange Control="0" Value="0"/>
+          <ControlChange Control="32" Value="112"/>
+        </MIDICommands>
+        <PatchNameList>
+          <Patch Number="001" Name="001 Grand Piano1" ProgramChange="0"/>
+        </PatchNameList>
+      </PatchBank>
+      <PatchBank Name="002-129 Panel Voices">
+        <MIDICommands>
+          <ControlChange Control="0" Value="0"/>
+          <ControlChange Control="32" Value="0"/>
+        </MIDICommands>
+        <PatchNameList>
+          <Patch Number="002" Name="002 Grand Piano2" ProgramChange="0"/>
+          <Patch Number="003" Name="003 Bright Piano" ProgramChange="1"/>
+          <Patch Number="004" Name="004 Honky-tonk Piano" ProgramChange="3"/>
+          <Patch Number="005" Name="005 Harpsichord" ProgramChange="6"/>
+          <Patch Number="006" Name="006 Electric Piano 1" ProgramChange="4"/>
+          <Patch Number="007" Name="007 Electric Piano 2" ProgramChange="5"/>
+          <Patch Number="008" Name="008 Electric Grand Piano" ProgramChange="2"/>
+          <Patch Number="009" Name="009 Clavi" ProgramChange="7"/>
+          <Patch Number="010" Name="010 Drawbar Organ" ProgramChange="16"/>
+          <Patch Number="011" Name="011 Percussive Organ" ProgramChange="17"/>
+          <Patch Number="012" Name="012 Rock Organ" ProgramChange="18"/>
+          <Patch Number="013" Name="013 Church Organ" ProgramChange="19"/>
+          <Patch Number="014" Name="014 Reed Organ" ProgramChange="20"/>
+          <Patch Number="015" Name="015 Accordion" ProgramChange="21"/>
+          <Patch Number="016" Name="016 Tango Accordion" ProgramChange="23"/>
+          <Patch Number="017" Name="017 Harmonica" ProgramChange="22"/>
+          <Patch Number="018" Name="018 Nylon Guitar" ProgramChange="24"/>
+          <Patch Number="019" Name="019 Steel Guitar" ProgramChange="25"/>
+          <Patch Number="020" Name="020 Jazz Guitar" ProgramChange="26"/>
+          <Patch Number="021" Name="021 Clean Guitar" ProgramChange="27"/>
+          <Patch Number="022" Name="022 Muted Guitar" ProgramChange="28"/>
+          <Patch Number="023" Name="023 Overdriven Guitar" ProgramChange="29"/>
+          <Patch Number="024" Name="024 Distortion Guitar" ProgramChange="30"/>
+          <Patch Number="025" Name="025 Guitar Harmonics" ProgramChange="31"/>
+          <Patch Number="026" Name="026 Acoustic Bass" ProgramChange="32"/>
+          <Patch Number="027" Name="027 Finger Bass" ProgramChange="33"/>
+          <Patch Number="028" Name="028 Pick Bass" ProgramChange="34"/>
+          <Patch Number="029" Name="029 Fretless Bass" ProgramChange="35"/>
+          <Patch Number="030" Name="030 Slap Bass 1" ProgramChange="36"/>
+          <Patch Number="031" Name="031 Slap Bass 2" ProgramChange="37"/>
+          <Patch Number="032" Name="032 Synth Bass 1" ProgramChange="38"/>
+          <Patch Number="033" Name="033 Synth Bass 2" ProgramChange="39"/>
+          <Patch Number="034" Name="034 Strings 1" ProgramChange="48"/>
+          <Patch Number="035" Name="035 Strings 2" ProgramChange="49"/>
+          <Patch Number="036" Name="036 Synth Strings 1" ProgramChange="50"/>
+          <Patch Number="037" Name="037 Synth Strings 2" ProgramChange="51"/>
+          <Patch Number="038" Name="038 Tremolo Strings" ProgramChange="44"/>
+          <Patch Number="039" Name="039 Pizzicato Strings" ProgramChange="45"/>
+          <Patch Number="040" Name="040 Violin" ProgramChange="40"/>
+          <Patch Number="041" Name="041 Viola" ProgramChange="41"/>
+          <Patch Number="042" Name="042 Cello" ProgramChange="42"/>
+          <Patch Number="043" Name="043 Contrabass" ProgramChange="43"/>
+          <Patch Number="044" Name="044 Orchestral Harp" ProgramChange="46"/>
+          <Patch Number="045" Name="045 Orchestra Hit" ProgramChange="55"/>
+          <Patch Number="046" Name="046 Choir Aahs" ProgramChange="52"/>
+          <Patch Number="047" Name="047 Voice Oohs" ProgramChange="53"/>
+          <Patch Number="048" Name="048 Synth Voice" ProgramChange="54"/>
+          <Patch Number="049" Name="049 Tenor Sax" ProgramChange="66"/>
+          <Patch Number="050" Name="050 Alto Sax" ProgramChange="65"/>
+          <Patch Number="051" Name="051 Soprano Sax" ProgramChange="64"/>
+          <Patch Number="052" Name="052 Baritone Sax" ProgramChange="67"/>
+          <Patch Number="053" Name="053 Oboe" ProgramChange="68"/>
+          <Patch Number="054" Name="054 Clarinet" ProgramChange="71"/>
+          <Patch Number="055" Name="055 English Horn" ProgramChange="69"/>
+          <Patch Number="056" Name="056 Bassoon" ProgramChange="70"/>
+          <Patch Number="057" Name="057 Trumpet" ProgramChange="56"/>
+          <Patch Number="058" Name="058 Muted Trumpet" ProgramChange="59"/>
+          <Patch Number="059" Name="059 Trombone" ProgramChange="57"/>
+          <Patch Number="060" Name="060 French Horn" ProgramChange="60"/>
+          <Patch Number="061" Name="061 Tuba" ProgramChange="58"/>
+          <Patch Number="062" Name="062 Brass Section" ProgramChange="61"/>
+          <Patch Number="063" Name="063 Synth Brass 1" ProgramChange="62"/>
+          <Patch Number="064" Name="064 Synth Brass 2" ProgramChange="63"/>
+          <Patch Number="065" Name="065 Flute" ProgramChange="73"/>
+          <Patch Number="066" Name="066 Piccolo" ProgramChange="72"/>
+          <Patch Number="067" Name="067 Pan Flute" ProgramChange="75"/>
+          <Patch Number="068" Name="068 Recorder" ProgramChange="74"/>
+          <Patch Number="069" Name="069 Blown Bottle" ProgramChange="76"/>
+          <Patch Number="070" Name="070 Shakuhachi" ProgramChange="77"/>
+          <Patch Number="071" Name="071 Whistle" ProgramChange="78"/>
+          <Patch Number="072" Name="072 Ocarina" ProgramChange="79"/>
+          <Patch Number="073" Name="073 Square Lead" ProgramChange="80"/>
+          <Patch Number="074" Name="074 Sawtooth Lead" ProgramChange="81"/>
+          <Patch Number="075" Name="075 Calliope Lead" ProgramChange="82"/>
+          <Patch Number="076" Name="076 Chiff Lead" ProgramChange="83"/>
+          <Patch Number="077" Name="077 Charang Lead" ProgramChange="84"/>
+          <Patch Number="078" Name="078 Voice Lead" ProgramChange="85"/>
+          <Patch Number="079" Name="079 Fifths Lead" ProgramChange="86"/>
+          <Patch Number="080" Name="080 Bass &amp; Lead" ProgramChange="87"/>
+          <Patch Number="081" Name="081 New Age Pad" ProgramChange="88"/>
+          <Patch Number="082" Name="082 Warm Pad" ProgramChange="89"/>
+          <Patch Number="083" Name="083 Poly Synth Pad" ProgramChange="90"/>
+          <Patch Number="084" Name="084 Choir Pad" ProgramChange="91"/>
+          <Patch Number="085" Name="085 Bowed Pad" ProgramChange="92"/>
+          <Patch Number="086" Name="086 Metallic Pad" ProgramChange="93"/>
+          <Patch Number="087" Name="087 Halo Pad" ProgramChange="94"/>
+          <Patch Number="088" Name="088 Sweep Pad" ProgramChange="95"/>
+          <Patch Number="089" Name="089 Vibraphone" ProgramChange="11"/>
+          <Patch Number="090" Name="090 Marimba" ProgramChange="12"/>
+          <Patch Number="091" Name="091 Xylophone" ProgramChange="13"/>
+          <Patch Number="092" Name="092 Steel Drums" ProgramChange="114"/>
+          <Patch Number="093" Name="093 Celesta" ProgramChange="8"/>
+          <Patch Number="094" Name="094 Music Box" ProgramChange="10"/>
+          <Patch Number="095" Name="095 Tubular Bells" ProgramChange="14"/>
+          <Patch Number="096" Name="096 Timpani" ProgramChange="47"/>
+          <Patch Number="097" Name="097 Glockenspiel" ProgramChange="9"/>
+          <Patch Number="098" Name="098 Tinkle Bell" ProgramChange="112"/>
+          <Patch Number="099" Name="099 Agogo" ProgramChange="113"/>
+          <Patch Number="100" Name="100 Woodblock" ProgramChange="115"/>
+          <Patch Number="101" Name="101 Taiko Drum" ProgramChange="116"/>
+          <Patch Number="102" Name="102 Melodic Tom" ProgramChange="117"/>
+          <Patch Number="103" Name="103 Synth Drum" ProgramChange="118"/>
+          <Patch Number="104" Name="104 Reverse Cymbal" ProgramChange="119"/>
+          <Patch Number="105" Name="105 Rain" ProgramChange="96"/>
+          <Patch Number="106" Name="106 Sound Track" ProgramChange="97"/>
+          <Patch Number="107" Name="107 Crystal" ProgramChange="98"/>
+          <Patch Number="108" Name="108 Atmosphere" ProgramChange="99"/>
+          <Patch Number="109" Name="109 Brightness" ProgramChange="100"/>
+          <Patch Number="110" Name="110 Goblins" ProgramChange="101"/>
+          <Patch Number="111" Name="111 Echoes" ProgramChange="102"/>
+          <Patch Number="112" Name="112 Sci-Fi" ProgramChange="103"/>
+          <Patch Number="113" Name="113 Sitar" ProgramChange="104"/>
+          <Patch Number="114" Name="114 Dulcimer" ProgramChange="15"/>
+          <Patch Number="115" Name="115 Banjo" ProgramChange="105"/>
+          <Patch Number="116" Name="116 Shamisen" ProgramChange="106"/>
+          <Patch Number="117" Name="117 Koto" ProgramChange="107"/>
+          <Patch Number="118" Name="118 Kalimba" ProgramChange="108"/>
+          <Patch Number="119" Name="119 Bagpipe" ProgramChange="109"/>
+          <Patch Number="120" Name="120 Fiddle" ProgramChange="110"/>
+          <Patch Number="121" Name="121 Shanai" ProgramChange="111"/>
+          <Patch Number="122" Name="122 Fret Noise" ProgramChange="120"/>
+          <Patch Number="123" Name="123 Breath Noise" ProgramChange="121"/>
+          <Patch Number="124" Name="124 Seashore" ProgramChange="122"/>
+          <Patch Number="125" Name="125 Bird Tweet" ProgramChange="123"/>
+          <Patch Number="126" Name="126 Telephone Ring" ProgramChange="124"/>
+          <Patch Number="127" Name="127 Helicopter" ProgramChange="125"/>
+          <Patch Number="128" Name="128 Applause" ProgramChange="126"/>
+          <Patch Number="129" Name="129 Gunshot" ProgramChange="127"/>
+        </PatchNameList>
+      </PatchBank>
+      <PatchBank Name="130-139 Drum Kits">
+        <MIDICommands>
+          <ControlChange Control="0" Value="127"/>
+          <ControlChange Control="32" Value="0"/>
+        </MIDICommands>
+        <PatchNameList>
+          <Patch Number="130" Name="130 Standard Kit 1" ProgramChange="0">
+            <UsesNoteNameList Name="Standard Kit 1"/>
+          </Patch>
+          <Patch Number="131" Name="131 Standard Kit 2" ProgramChange="1">
+            <UsesNoteNameList Name="Standard Kit 2"/>
+          </Patch>
+          <Patch Number="132" Name="132 Room Kit" ProgramChange="8">
+            <UsesNoteNameList Name="Room Kit"/>
+          </Patch>
+          <Patch Number="133" Name="133 Rock Kit" ProgramChange="16">
+            <UsesNoteNameList Name="Rock Kit"/>
+          </Patch>
+          <Patch Number="134" Name="134 Electronic Kit" ProgramChange="24">
+            <UsesNoteNameList Name="Electronic Kit"/>
+          </Patch>
+          <Patch Number="135" Name="135 Analog Kit" ProgramChange="25">
+            <UsesNoteNameList Name="Analog Kit"/>
+          </Patch>
+          <Patch Number="136" Name="136 Dance Kit" ProgramChange="27">
+            <UsesNoteNameList Name="Dance Kit"/>
+          </Patch>
+          <Patch Number="137" Name="137 Jazz Kit" ProgramChange="32">
+            <UsesNoteNameList Name="Jazz Kit"/>
+          </Patch>
+          <Patch Number="138" Name="138 Brush Kit" ProgramChange="40">
+            <UsesNoteNameList Name="Brush Kit"/>
+          </Patch>
+          <Patch Number="139" Name="139 Symphony Kit" ProgramChange="48">
+            <UsesNoteNameList Name="Symphony Kit"/>
+          </Patch>
+        </PatchNameList>
+      </PatchBank>
+      <PatchBank Name="140-142 SFX Kits">
+        <MIDICommands>
+          <ControlChange Control="0" Value="126"/>
+          <ControlChange Control="32" Value="0"/>
+        </MIDICommands>
+        <PatchNameList>
+          <Patch Number="140" Name="140 SFX Kit 1" ProgramChange="0">
+            <UsesNoteNameList Name="SFX Kit 1"/>
+          </Patch>
+          <Patch Number="141" Name="141 SFX Kit 2" ProgramChange="1">
+            <UsesNoteNameList Name="SFX Kit 2"/>
+          </Patch>
+          <Patch Number="142" Name="142 Sound Effect Kit" ProgramChange="112">
+            <UsesNoteNameList Name="Sound Effect Kit"/>
+          </Patch>
+        </PatchNameList>
+      </PatchBank>
+      <PatchBank Name="143-152 XGlite (LSB 1)">
+        <MIDICommands>
+          <ControlChange Control="0" Value="0"/>
+          <ControlChange Control="32" Value="1"/>
+        </MIDICommands>
+        <PatchNameList>
+          <Patch Number="143" Name="143 Grand Piano KSP" ProgramChange="0"/>
+          <Patch Number="144" Name="144 Bright Piano KSP" ProgramChange="1"/>
+          <Patch Number="145" Name="145 Electric Grand Piano KSP" ProgramChange="2"/>
+          <Patch Number="146" Name="146 Honky-tonk Piano KSP" ProgramChange="3"/>
+          <Patch Number="147" Name="147 Electric Piano 1 KSP" ProgramChange="4"/>
+          <Patch Number="148" Name="148 Electric Piano 2 KSP" ProgramChange="5"/>
+          <Patch Number="149" Name="149 Harpsichord KSP" ProgramChange="6"/>
+          <Patch Number="150" Name="150 Clavi KSP" ProgramChange="7"/>
+          <Patch Number="151" Name="151 Vibraphone KSP" ProgramChange="11"/>
+          <Patch Number="152" Name="152 Marimba KSP" ProgramChange="12"/>
+        </PatchNameList>
+      </PatchBank>
+      <PatchBank Name="153-155 XGlite (LSB 3)">
+        <MIDICommands>
+          <ControlChange Control="0" Value="0"/>
+          <ControlChange Control="32" Value="3"/>
+        </MIDICommands>
+        <PatchNameList>
+          <Patch Number="153" Name="153 Stereo Strings" ProgramChange="48"/>
+          <Patch Number="154" Name="154 Stereo Slow Strings" ProgramChange="49"/>
+          <Patch Number="155" Name="155 Stereo Choir" ProgramChange="52"/>
+        </PatchNameList>
+      </PatchBank>
+      <PatchBank Name="156-159 XGlite (LSB 6)">
+        <MIDICommands>
+          <ControlChange Control="0" Value="0"/>
+          <ControlChange Control="32" Value="6"/>
+        </MIDICommands>
+        <PatchNameList>
+          <Patch Number="156" Name="156 Mellow Synth Bass" ProgramChange="39"/>
+          <Patch Number="157" Name="157 French Horn Solo" ProgramChange="60"/>
+          <Patch Number="158" Name="158 Square Lead 2" ProgramChange="80"/>
+          <Patch Number="159" Name="159 Sawtooth Lead 2" ProgramChange="81"/>
+        </PatchNameList>
+      </PatchBank>
+      <PatchBank Name="160-165 XGlite (LSB 8)">
+        <MIDICommands>
+          <ControlChange Control="0" Value="0"/>
+          <ControlChange Control="32" Value="8"/>
+        </MIDICommands>
+        <PatchNameList>
+          <Patch Number="160" Name="160 Slow Violin" ProgramChange="40"/>
+          <Patch Number="161" Name="161 Slow Tremolo Strings" ProgramChange="44"/>
+          <Patch Number="162" Name="162 Slow Strings" ProgramChange="48"/>
+          <Patch Number="163" Name="163 Legato Strings" ProgramChange="49"/>
+          <Patch Number="164" Name="164 LM Square" ProgramChange="80"/>
+          <Patch Number="165" Name="165 Thick Sawtooth" ProgramChange="81"/>
+        </PatchNameList>
+      </PatchBank>
+      <PatchBank Name="166-167 XGlite (LSB 12)">
+        <MIDICommands>
+          <ControlChange Control="0" Value="0"/>
+          <ControlChange Control="32" Value="12"/>
+        </MIDICommands>
+        <PatchNameList>
+          <Patch Number="166" Name="166 Sequenced Bass" ProgramChange="39"/>
+          <Patch Number="167" Name="167 Synth Drum Comp" ProgramChange="98"/>
+        </PatchNameList>
+      </PatchBank>
+      <PatchBank Name="168 XGlite (LSB 14)">
+        <MIDICommands>
+          <ControlChange Control="0" Value="0"/>
+          <ControlChange Control="32" Value="14"/>
+        </MIDICommands>
+        <PatchNameList>
+          <Patch Number="168" Name="168 Popcorn" ProgramChange="98"/>
+        </PatchNameList>
+      </PatchBank>
+      <PatchBank Name="169 XGlite (LSB 16)">
+        <MIDICommands>
+          <ControlChange Control="0" Value="0"/>
+          <ControlChange Control="32" Value="16"/>
+        </MIDICommands>
+        <PatchNameList>
+          <Patch Number="169" Name="169 Big &amp; Low" ProgramChange="87"/>
+        </PatchNameList>
+      </PatchBank>
+      <PatchBank Name="170-177 XGlite (LSB 18)">
+        <MIDICommands>
+          <ControlChange Control="0" Value="0"/>
+          <ControlChange Control="32" Value="18"/>
+        </MIDICommands>
+        <PatchNameList>
+          <Patch Number="170" Name="170 Finger Dark" ProgramChange="33"/>
+          <Patch Number="171" Name="171 Click Synth Bass" ProgramChange="39"/>
+          <Patch Number="172" Name="172 Trombone 2" ProgramChange="57"/>
+          <Patch Number="173" Name="173 Soft Brass" ProgramChange="63"/>
+          <Patch Number="174" Name="174 Hollow" ProgramChange="80"/>
+          <Patch Number="175" Name="175 Dynamic Sawtooth" ProgramChange="81"/>
+          <Patch Number="176" Name="176 Tiny Bells" ProgramChange="98"/>
+          <Patch Number="177" Name="177 Warm Atmosphere" ProgramChange="99"/>
+        </PatchNameList>
+      </PatchBank>
+      <PatchBank Name="178-181 XGlite (LSB 19)">
+        <MIDICommands>
+          <ControlChange Control="0" Value="0"/>
+          <ControlChange Control="32" Value="19"/>
+        </MIDICommands>
+        <PatchNameList>
+          <Patch Number="178" Name="178 Synth Bass 2 Dark" ProgramChange="39"/>
+          <Patch Number="179" Name="179 Shroud" ProgramChange="80"/>
+          <Patch Number="180" Name="180 Digital Sawtooth" ProgramChange="81"/>
+          <Patch Number="181" Name="181 Hollow Release" ProgramChange="99"/>
+        </PatchNameList>
+      </PatchBank>
+      <PatchBank Name="182-183 XGlite (LSB 20)">
+        <MIDICommands>
+          <ControlChange Control="0" Value="0"/>
+          <ControlChange Control="32" Value="20"/>
+        </MIDICommands>
+        <PatchNameList>
+          <Patch Number="182" Name="182 Resonant Synth Brass" ProgramChange="62"/>
+          <Patch Number="183" Name="183 Big Lead" ProgramChange="81"/>
+        </PatchNameList>
+      </PatchBank>
+      <PatchBank Name="184 XGlite (LSB 24)">
+        <MIDICommands>
+          <ControlChange Control="0" Value="0"/>
+          <ControlChange Control="32" Value="24"/>
+        </MIDICommands>
+        <PatchNameList>
+          <Patch Number="184" Name="184 70's Percussive Organ" ProgramChange="17"/>
+        </PatchNameList>
+      </PatchBank>
+      <PatchBank Name="185 XGlite (LSB 27)">
+        <MIDICommands>
+          <ControlChange Control="0" Value="0"/>
+          <ControlChange Control="32" Value="27"/>
+        </MIDICommands>
+        <PatchNameList>
+          <Patch Number="185" Name="185 Prologue" ProgramChange="97"/>
+        </PatchNameList>
+      </PatchBank>
+      <PatchBank Name="186-187 XGlite (LSB 28)">
+        <MIDICommands>
+          <ControlChange Control="0" Value="0"/>
+          <ControlChange Control="32" Value="28"/>
+        </MIDICommands>
+        <PatchNameList>
+          <Patch Number="186" Name="186 Muted Pick Bass" ProgramChange="34"/>
+          <Patch Number="187" Name="187 Muted Banjo" ProgramChange="105"/>
+        </PatchNameList>
+      </PatchBank>
+      <PatchBank Name="188-202 XGlite (LSB 32)">
+        <MIDICommands>
+          <ControlChange Control="0" Value="0"/>
+          <ControlChange Control="32" Value="32"/>
+        </MIDICommands>
+        <PatchNameList>
+          <Patch Number="188" Name="188 Detuned CP80" ProgramChange="2"/>
+          <Patch Number="189" Name="189 Chorus Electric Piano 1" ProgramChange="4"/>
+          <Patch Number="190" Name="190 Chorus Electric Piano 2" ProgramChange="5"/>
+          <Patch Number="191" Name="191 Detuned Drawbar Organ" ProgramChange="16"/>
+          <Patch Number="192" Name="192 Detuned Percussive Organ" ProgramChange="17"/>
+          <Patch Number="193" Name="193 Church Organ 3" ProgramChange="19"/>
+          <Patch Number="194" Name="194 Harmonica 2" ProgramChange="22"/>
+          <Patch Number="195" Name="195 Jazz Amp" ProgramChange="26"/>
+          <Patch Number="196" Name="196 Chorus Guitar" ProgramChange="27"/>
+          <Patch Number="197" Name="197 Fretless Bass 2" ProgramChange="35"/>
+          <Patch Number="198" Name="198 Punch Thumb Bass" ProgramChange="36"/>
+          <Patch Number="199" Name="199 Mellow Choir" ProgramChange="52"/>
+          <Patch Number="200" Name="200 Warm Trumpet" ProgramChange="56"/>
+          <Patch Number="201" Name="201 French Horn 2" ProgramChange="60"/>
+          <Patch Number="202" Name="202 Detuned Sitar" ProgramChange="104"/>
+        </PatchNameList>
+      </PatchBank>
+      <PatchBank Name="203-205 XGlite (LSB 33)">
+        <MIDICommands>
+          <ControlChange Control="0" Value="0"/>
+          <ControlChange Control="32" Value="33"/>
+        </MIDICommands>
+        <PatchNameList>
+          <Patch Number="203" Name="203 60's Drawbar Organ 1" ProgramChange="16"/>
+          <Patch Number="204" Name="204 Light Organ" ProgramChange="17"/>
+          <Patch Number="205" Name="205 Fretless Bass 3" ProgramChange="35"/>
+        </PatchNameList>
+      </PatchBank>
+      <PatchBank Name="206-207 XGlite (LSB 34)">
+        <MIDICommands>
+          <ControlChange Control="0" Value="0"/>
+          <ControlChange Control="32" Value="34"/>
+        </MIDICommands>
+        <PatchNameList>
+          <Patch Number="206" Name="206 60's Drawbar Organ 2" ProgramChange="16"/>
+          <Patch Number="207" Name="207 Fretless Bass 4" ProgramChange="35"/>
+        </PatchNameList>
+      </PatchBank>
+      <PatchBank Name="208-218 XGlite (LSB 35)">
+        <MIDICommands>
+          <ControlChange Control="0" Value="0"/>
+          <ControlChange Control="32" Value="35"/>
+        </MIDICommands>
+        <PatchNameList>
+          <Patch Number="208" Name="208 Harpsichord 3" ProgramChange="6"/>
+          <Patch Number="209" Name="209 Dulcimer 2" ProgramChange="15"/>
+          <Patch Number="210" Name="210 70's Drawbar Organ 1" ProgramChange="16"/>
+          <Patch Number="211" Name="211 Church Organ 2" ProgramChange="19"/>
+          <Patch Number="212" Name="212 12-string Guitar" ProgramChange="25"/>
+          <Patch Number="213" Name="213 60's Strings" ProgramChange="48"/>
+          <Patch Number="214" Name="214 Orchestra Hit 2" ProgramChange="55"/>
+          <Patch Number="215" Name="215 Trumpet &amp; Trombone Section" ProgramChange="61"/>
+          <Patch Number="216" Name="216 Big Five" ProgramChange="86"/>
+          <Patch Number="217" Name="217 Round Glockenspiel" ProgramChange="98"/>
+          <Patch Number="218" Name="218 Sitar 2" ProgramChange="104"/>
+        </PatchNameList>
+      </PatchBank>
+      <PatchBank Name="219-221 XGlite (LSB 37)">
+        <MIDICommands>
+          <ControlChange Control="0" Value="0"/>
+          <ControlChange Control="32" Value="37"/>
+        </MIDICommands>
+        <PatchNameList>
+          <Patch Number="219" Name="219 60's Drawbar Organ 3" ProgramChange="16"/>
+          <Patch Number="220" Name="220 Percussive Organ 2" ProgramChange="17"/>
+          <Patch Number="221" Name="221 Horn Orchestra" ProgramChange="60"/>
+        </PatchNameList>
+      </PatchBank>
+      <PatchBank Name="222-242 XGlite (LSB 40)">
+        <MIDICommands>
+          <ControlChange Control="0" Value="0"/>
+          <ControlChange Control="32" Value="40"/>
+        </MIDICommands>
+        <PatchNameList>
+          <Patch Number="222" Name="222 Piano Strings" ProgramChange="0"/>
+          <Patch Number="223" Name="223 16+2'2/3" ProgramChange="16"/>
+          <Patch Number="224" Name="224 Notre Dame" ProgramChange="19"/>
+          <Patch Number="225" Name="225 Puff Organ" ProgramChange="20"/>
+          <Patch Number="226" Name="226 Nylon &amp; Steel Guitar" ProgramChange="25"/>
+          <Patch Number="227" Name="227 Funk Guitar 1" ProgramChange="28"/>
+          <Patch Number="228" Name="228 Feedback Guitar" ProgramChange="30"/>
+          <Patch Number="229" Name="229 Jazz Rhythm" ProgramChange="32"/>
+          <Patch Number="230" Name="230 Bass &amp; Distorted Electric Guitar" ProgramChange="33"/>
+          <Patch Number="231" Name="231 Techno Synth Bass" ProgramChange="38"/>
+          <Patch Number="232" Name="232 Modular Synth Bass" ProgramChange="39"/>
+          <Patch Number="233" Name="233 Suspense Strings" ProgramChange="44"/>
+          <Patch Number="234" Name="234 Yang Chin" ProgramChange="46"/>
+          <Patch Number="235" Name="235 Orchestra" ProgramChange="48"/>
+          <Patch Number="236" Name="236 Warm Strings" ProgramChange="49"/>
+          <Patch Number="237" Name="237 Choir Strings" ProgramChange="52"/>
+          <Patch Number="238" Name="238 Synth Voice 2" ProgramChange="54"/>
+          <Patch Number="239" Name="239 Sax Section" ProgramChange="65"/>
+          <Patch Number="240" Name="240 Breathy Tenor Sax" ProgramChange="66"/>
+          <Patch Number="241" Name="241 Glockenspiel Chimes" ProgramChange="98"/>
+          <Patch Number="242" Name="242 Nylon Electric Piano" ProgramChange="99"/>
+        </PatchNameList>
+      </PatchBank>
+      <PatchBank Name="243-253 XGlite (LSB 41)">
+        <MIDICommands>
+          <ControlChange Control="0" Value="0"/>
+          <ControlChange Control="32" Value="41"/>
+        </MIDICommands>
+        <PatchNameList>
+          <Patch Number="243" Name="243 Dream" ProgramChange="0"/>
+          <Patch Number="244" Name="244 DX + Analog Electric Piano" ProgramChange="5"/>
+          <Patch Number="245" Name="245 Steel Guitar with Body Sound" ProgramChange="25"/>
+          <Patch Number="246" Name="246 Muted Steel Guitar" ProgramChange="28"/>
+          <Patch Number="247" Name="247 Feedback Guitar 2" ProgramChange="30"/>
+          <Patch Number="248" Name="248 DX Bass" ProgramChange="39"/>
+          <Patch Number="249" Name="249 Orchestra 2" ProgramChange="48"/>
+          <Patch Number="250" Name="250 Kingdom" ProgramChange="49"/>
+          <Patch Number="251" Name="251 Choral" ProgramChange="54"/>
+          <Patch Number="252" Name="252 Choir Brass" ProgramChange="63"/>
+          <Patch Number="253" Name="253 Clear Bells" ProgramChange="98"/>
+        </PatchNameList>
+      </PatchBank>
+      <PatchBank Name="254-255 XGlite (LSB 42)">
+        <MIDICommands>
+          <ControlChange Control="0" Value="0"/>
+          <ControlChange Control="32" Value="42"/>
+        </MIDICommands>
+        <PatchNameList>
+          <Patch Number="254" Name="254 Tremolo Orchestra" ProgramChange="48"/>
+          <Patch Number="255" Name="255 Chorus Bells" ProgramChange="98"/>
+        </PatchNameList>
+      </PatchBank>
+      <PatchBank Name="256-259 XGlite (LSB 43)">
+        <MIDICommands>
+          <ControlChange Control="0" Value="0"/>
+          <ControlChange Control="32" Value="43"/>
+        </MIDICommands>
+        <PatchNameList>
+          <Patch Number="256" Name="256 Velocity Guitar Harmonics" ProgramChange="24"/>
+          <Patch Number="257" Name="257 Guitar Pinch" ProgramChange="29"/>
+          <Patch Number="258" Name="258 Finger Slap Bass" ProgramChange="33"/>
+          <Patch Number="259" Name="259 Velocity Switch Slap" ProgramChange="37"/>
+        </PatchNameList>
+      </PatchBank>
+      <PatchBank Name="260-263 XGlite (LSB 45)">
+        <MIDICommands>
+          <ControlChange Control="0" Value="0"/>
+          <ControlChange Control="32" Value="45"/>
+        </MIDICommands>
+        <PatchNameList>
+          <Patch Number="260" Name="260 Jazz Man" ProgramChange="28"/>
+          <Patch Number="261" Name="261 Velocity Crossfade Upright Bass" ProgramChange="32"/>
+          <Patch Number="262" Name="262 Finger Bass 2" ProgramChange="33"/>
+          <Patch Number="263" Name="263 Velocity Strings" ProgramChange="48"/>
+        </PatchNameList>
+      </PatchBank>
+      <PatchBank Name="264-279 XGlite (LSB 64)">
+        <MIDICommands>
+          <ControlChange Control="0" Value="0"/>
+          <ControlChange Control="32" Value="64"/>
+        </MIDICommands>
+        <PatchNameList>
+          <Patch Number="264" Name="264 Orgel" ProgramChange="10"/>
+          <Patch Number="265" Name="265 Sine Marimba" ProgramChange="12"/>
+          <Patch Number="266" Name="266 Organ Bass" ProgramChange="16"/>
+          <Patch Number="267" Name="267 Rotary Organ" ProgramChange="18"/>
+          <Patch Number="268" Name="268 Organ Flute" ProgramChange="19"/>
+          <Patch Number="269" Name="269 Tango Accordion 2" ProgramChange="23"/>
+          <Patch Number="270" Name="270 Analog Voice" ProgramChange="54"/>
+          <Patch Number="271" Name="271 Impact" ProgramChange="55"/>
+          <Patch Number="272" Name="272 Mellow" ProgramChange="80"/>
+          <Patch Number="273" Name="273 Distorted Lead" ProgramChange="84"/>
+          <Patch Number="274" Name="274 Fat &amp; Perky" ProgramChange="87"/>
+          <Patch Number="275" Name="275 Fantasy" ProgramChange="88"/>
+          <Patch Number="276" Name="276 Nylon Harp" ProgramChange="99"/>
+          <Patch Number="277" Name="277 Goblins Synth" ProgramChange="101"/>
+          <Patch Number="278" Name="278 Melodic Tom 2" ProgramChange="117"/>
+          <Patch Number="279" Name="279 Analog Tom" ProgramChange="118"/>
+        </PatchNameList>
+      </PatchBank>
+      <PatchBank Name="280-293 XGlite (LSB 65)">
+        <MIDICommands>
+          <ControlChange Control="0" Value="0"/>
+          <ControlChange Control="32" Value="65"/>
+        </MIDICommands>
+        <PatchNameList>
+          <Patch Number="280" Name="280 70's Drawbar Organ 2" ProgramChange="16"/>
+          <Patch Number="281" Name="281 Slow Rotary" ProgramChange="18"/>
+          <Patch Number="282" Name="282 Tremolo Organ Flute" ProgramChange="19"/>
+          <Patch Number="283" Name="283 Guitar Feedback" ProgramChange="31"/>
+          <Patch Number="284" Name="284 Modulated Bass" ProgramChange="33"/>
+          <Patch Number="285" Name="285 Solo Sine" ProgramChange="80"/>
+          <Patch Number="286" Name="286 Pure Pad" ProgramChange="82"/>
+          <Patch Number="287" Name="287 Soft Whirl" ProgramChange="87"/>
+          <Patch Number="288" Name="288 African Wind" ProgramChange="96"/>
+          <Patch Number="289" Name="289 Soft Crystal" ProgramChange="98"/>
+          <Patch Number="290" Name="290 Harp Vox" ProgramChange="99"/>
+          <Patch Number="291" Name="291 Creeper" ProgramChange="101"/>
+          <Patch Number="292" Name="292 Real Tom" ProgramChange="117"/>
+          <Patch Number="293" Name="293 Electronic Percussion" ProgramChange="118"/>
+        </PatchNameList>
+      </PatchBank>
+      <PatchBank Name="294-301 XGlite (LSB 66)">
+        <MIDICommands>
+          <ControlChange Control="0" Value="0"/>
+          <ControlChange Control="32" Value="66"/>
+        </MIDICommands>
+        <PatchNameList>
+          <Patch Number="294" Name="294 Cheezy Organ" ProgramChange="16"/>
+          <Patch Number="295" Name="295 Fast Rotary" ProgramChange="18"/>
+          <Patch Number="296" Name="296 Guitar Harmonics 2" ProgramChange="31"/>
+          <Patch Number="297" Name="297 Sine Lead" ProgramChange="80"/>
+          <Patch Number="298" Name="298 Itopia" ProgramChange="91"/>
+          <Patch Number="299" Name="299 Carib" ProgramChange="96"/>
+          <Patch Number="300" Name="300 Atmosphere Pad" ProgramChange="99"/>
+          <Patch Number="301" Name="301 Rock Tom" ProgramChange="117"/>
+        </PatchNameList>
+      </PatchBank>
+      <PatchBank Name="302-303 XGlite (LSB 67)">
+        <MIDICommands>
+          <ControlChange Control="0" Value="0"/>
+          <ControlChange Control="32" Value="67"/>
+        </MIDICommands>
+        <PatchNameList>
+          <Patch Number="302" Name="302 Drawbar Organ 3" ProgramChange="16"/>
+          <Patch Number="303" Name="303 Ritual" ProgramChange="101"/>
+        </PatchNameList>
+      </PatchBank>
+      <PatchBank Name="304 XGlite (LSB 68)">
+        <MIDICommands>
+          <ControlChange Control="0" Value="0"/>
+          <ControlChange Control="32" Value="68"/>
+        </MIDICommands>
+        <PatchNameList>
+          <Patch Number="304" Name="304 To Heaven" ProgramChange="101"/>
+        </PatchNameList>
+      </PatchBank>
+      <PatchBank Name="305-306 XGlite (LSB 70)">
+        <MIDICommands>
+          <ControlChange Control="0" Value="0"/>
+          <ControlChange Control="32" Value="70"/>
+        </MIDICommands>
+        <PatchNameList>
+          <Patch Number="305" Name="305 Air Bells" ProgramChange="98"/>
+          <Patch Number="306" Name="306 Night" ProgramChange="101"/>
+        </PatchNameList>
+      </PatchBank>
+      <PatchBank Name="307-308 XGlite (LSB 71)">
+        <MIDICommands>
+          <ControlChange Control="0" Value="0"/>
+          <ControlChange Control="32" Value="71"/>
+        </MIDICommands>
+        <PatchNameList>
+          <Patch Number="307" Name="307 Bell Harp" ProgramChange="98"/>
+          <Patch Number="308" Name="308 Glisten" ProgramChange="101"/>
+        </PatchNameList>
+      </PatchBank>
+      <PatchBank Name="309 XGlite (LSB 72)">
+        <MIDICommands>
+          <ControlChange Control="0" Value="0"/>
+          <ControlChange Control="32" Value="72"/>
+        </MIDICommands>
+        <PatchNameList>
+          <Patch Number="309" Name="309 Gamelimba" ProgramChange="98"/>
+        </PatchNameList>
+      </PatchBank>
+      <PatchBank Name="310-320 XGlite (LSB 96)">
+        <MIDICommands>
+          <ControlChange Control="0" Value="0"/>
+          <ControlChange Control="32" Value="96"/>
+        </MIDICommands>
+        <PatchNameList>
+          <Patch Number="310" Name="310 Church Bells" ProgramChange="14"/>
+          <Patch Number="311" Name="311 Cimbalom" ProgramChange="15"/>
+          <Patch Number="312" Name="312 Ukulele" ProgramChange="24"/>
+          <Patch Number="313" Name="313 Mandolin" ProgramChange="25"/>
+          <Patch Number="314" Name="314 Sequenced Analog" ProgramChange="81"/>
+          <Patch Number="315" Name="315 Bell Choir" ProgramChange="101"/>
+          <Patch Number="316" Name="316 Rabab" ProgramChange="105"/>
+          <Patch Number="317" Name="317 Taisho-kin" ProgramChange="107"/>
+          <Patch Number="318" Name="318 Bonang" ProgramChange="112"/>
+          <Patch Number="319" Name="319 Castanets" ProgramChange="115"/>
+          <Patch Number="320" Name="320 Gran Cassa" ProgramChange="116"/>
+        </PatchNameList>
+      </PatchBank>
+      <PatchBank Name="321-328 XGlite (LSB 97)">
+        <MIDICommands>
+          <ControlChange Control="0" Value="0"/>
+          <ControlChange Control="32" Value="97"/>
+        </MIDICommands>
+        <PatchNameList>
+          <Patch Number="321" Name="321 Balimba" ProgramChange="12"/>
+          <Patch Number="322" Name="322 Carillon" ProgramChange="14"/>
+          <Patch Number="323" Name="323 Santur" ProgramChange="15"/>
+          <Patch Number="324" Name="324 Tamboura" ProgramChange="104"/>
+          <Patch Number="325" Name="325 Gopichant" ProgramChange="105"/>
+          <Patch Number="326" Name="326 Kanoon" ProgramChange="107"/>
+          <Patch Number="327" Name="327 Altair" ProgramChange="112"/>
+          <Patch Number="328" Name="328 Glass Percussion" ProgramChange="114"/>
+        </PatchNameList>
+      </PatchBank>
+      <PatchBank Name="329-332 XGlite (LSB 98)">
+        <MIDICommands>
+          <ControlChange Control="0" Value="0"/>
+          <ControlChange Control="32" Value="98"/>
+        </MIDICommands>
+        <PatchNameList>
+          <Patch Number="329" Name="329 Log Drums" ProgramChange="12"/>
+          <Patch Number="330" Name="330 Oud" ProgramChange="105"/>
+          <Patch Number="331" Name="331 Gamelan Gongs" ProgramChange="112"/>
+          <Patch Number="332" Name="332 Thai Bells" ProgramChange="114"/>
+        </PatchNameList>
+      </PatchBank>
+      <PatchBank Name="333 XGlite (LSB 99)">
+        <MIDICommands>
+          <ControlChange Control="0" Value="0"/>
+          <ControlChange Control="32" Value="99"/>
+        </MIDICommands>
+        <PatchNameList>
+          <Patch Number="333" Name="333 Stereo Gamelan Gongs" ProgramChange="112"/>
+        </PatchNameList>
+      </PatchBank>
+      <PatchBank Name="334 XGlite (LSB 100)">
+        <MIDICommands>
+          <ControlChange Control="0" Value="0"/>
+          <ControlChange Control="32" Value="100"/>
+        </MIDICommands>
+        <PatchNameList>
+          <Patch Number="334" Name="334 Rama Cymbal" ProgramChange="112"/>
+        </PatchNameList>
+      </PatchBank>
+      <PatchBank Name="335-375 XGlite Sound Effects">
+        <MIDICommands>
+          <ControlChange Control="0" Value="64"/>
+          <ControlChange Control="32" Value="0"/>
+        </MIDICommands>
+        <PatchNameList>
+          <Patch Number="335" Name="335 Cutting Noise" ProgramChange="0"/>
+          <Patch Number="336" Name="336 Cutting Noise 2" ProgramChange="1"/>
+          <Patch Number="337" Name="337 String Slap" ProgramChange="3"/>
+          <Patch Number="338" Name="338 Flute Key Click" ProgramChange="16"/>
+          <Patch Number="339" Name="339 Shower" ProgramChange="32"/>
+          <Patch Number="340" Name="340 Thunder" ProgramChange="33"/>
+          <Patch Number="341" Name="341 Wind" ProgramChange="34"/>
+          <Patch Number="342" Name="342 Stream" ProgramChange="35"/>
+          <Patch Number="343" Name="343 Bubble" ProgramChange="36"/>
+          <Patch Number="344" Name="344 Feed" ProgramChange="37"/>
+          <Patch Number="345" Name="345 Dog" ProgramChange="48"/>
+          <Patch Number="346" Name="346 Horse" ProgramChange="49"/>
+          <Patch Number="347" Name="347 Bird Tweet 2" ProgramChange="50"/>
+          <Patch Number="348" Name="348 Maou" ProgramChange="55"/>
+          <Patch Number="349" Name="349 Phone Call" ProgramChange="64"/>
+          <Patch Number="350" Name="350 Door Squeak" ProgramChange="65"/>
+          <Patch Number="351" Name="351 Door Slam" ProgramChange="66"/>
+          <Patch Number="352" Name="352 Scratch Cut" ProgramChange="67"/>
+          <Patch Number="353" Name="353 Scratch Split" ProgramChange="68"/>
+          <Patch Number="354" Name="354 Wind Chime" ProgramChange="69"/>
+          <Patch Number="355" Name="355 Telephone Ring 2" ProgramChange="70"/>
+          <Patch Number="356" Name="356 Car Engine Ignition" ProgramChange="80"/>
+          <Patch Number="357" Name="357 Car Tires Squeal" ProgramChange="81"/>
+          <Patch Number="358" Name="358 Car Passing" ProgramChange="82"/>
+          <Patch Number="359" Name="359 Car Crash" ProgramChange="83"/>
+          <Patch Number="360" Name="360 Siren" ProgramChange="84"/>
+          <Patch Number="361" Name="361 Train" ProgramChange="85"/>
+          <Patch Number="362" Name="362 Jet Plane" ProgramChange="86"/>
+          <Patch Number="363" Name="363 Starship" ProgramChange="87"/>
+          <Patch Number="364" Name="364 Burst" ProgramChange="88"/>
+          <Patch Number="365" Name="365 Roller Coaster" ProgramChange="89"/>
+          <Patch Number="366" Name="366 Submarine" ProgramChange="90"/>
+          <Patch Number="367" Name="367 Laugh" ProgramChange="96"/>
+          <Patch Number="368" Name="368 Scream" ProgramChange="97"/>
+          <Patch Number="369" Name="369 Punch" ProgramChange="98"/>
+          <Patch Number="370" Name="370 Heartbeat" ProgramChange="99"/>
+          <Patch Number="371" Name="371 Footsteps" ProgramChange="100"/>
+          <Patch Number="372" Name="372 Machine Gun" ProgramChange="112"/>
+          <Patch Number="373" Name="373 Laser Gun" ProgramChange="113"/>
+          <Patch Number="374" Name="374 Explosion" ProgramChange="114"/>
+          <Patch Number="375" Name="375 Firework" ProgramChange="115"/>
+        </PatchNameList>
+      </PatchBank>
+    </ChannelNameSet>
+    <ChannelNameSet Name="Drum Kits">
+      <AvailableForChannels>
+        <AvailableChannel Channel="1" Available="false"/>
+        <AvailableChannel Channel="2" Available="false"/>
+        <AvailableChannel Channel="3" Available="false"/>
+        <AvailableChannel Channel="4" Available="false"/>
+        <AvailableChannel Channel="5" Available="false"/>
+        <AvailableChannel Channel="6" Available="false"/>
+        <AvailableChannel Channel="7" Available="false"/>
+        <AvailableChannel Channel="8" Available="false"/>
+        <AvailableChannel Channel="9" Available="false"/>
+        <AvailableChannel Channel="10" Available="true"/>
+        <AvailableChannel Channel="11" Available="false"/>
+        <AvailableChannel Channel="12" Available="false"/>
+        <AvailableChannel Channel="13" Available="false"/>
+        <AvailableChannel Channel="14" Available="false"/>
+        <AvailableChannel Channel="15" Available="false"/>
+        <AvailableChannel Channel="16" Available="false"/>
+      </AvailableForChannels>
+      <UsesNoteNameList Name="Standard Kit 1"/>
+      <UsesControlNameList Name="Controls"/>
+      <PatchBank Name="130-139 Drum Kits">
+        <MIDICommands>
+          <ControlChange Control="0" Value="127"/>
+          <ControlChange Control="32" Value="0"/>
+        </MIDICommands>
+        <PatchNameList>
+          <Patch Number="130" Name="130 Standard Kit 1" ProgramChange="0">
+            <UsesNoteNameList Name="Standard Kit 1"/>
+          </Patch>
+          <Patch Number="131" Name="131 Standard Kit 2" ProgramChange="1">
+            <UsesNoteNameList Name="Standard Kit 2"/>
+          </Patch>
+          <Patch Number="132" Name="132 Room Kit" ProgramChange="8">
+            <UsesNoteNameList Name="Room Kit"/>
+          </Patch>
+          <Patch Number="133" Name="133 Rock Kit" ProgramChange="16">
+            <UsesNoteNameList Name="Rock Kit"/>
+          </Patch>
+          <Patch Number="134" Name="134 Electronic Kit" ProgramChange="24">
+            <UsesNoteNameList Name="Electronic Kit"/>
+          </Patch>
+          <Patch Number="135" Name="135 Analog Kit" ProgramChange="25">
+            <UsesNoteNameList Name="Analog Kit"/>
+          </Patch>
+          <Patch Number="136" Name="136 Dance Kit" ProgramChange="27">
+            <UsesNoteNameList Name="Dance Kit"/>
+          </Patch>
+          <Patch Number="137" Name="137 Jazz Kit" ProgramChange="32">
+            <UsesNoteNameList Name="Jazz Kit"/>
+          </Patch>
+          <Patch Number="138" Name="138 Brush Kit" ProgramChange="40">
+            <UsesNoteNameList Name="Brush Kit"/>
+          </Patch>
+          <Patch Number="139" Name="139 Symphony Kit" ProgramChange="48">
+            <UsesNoteNameList Name="Symphony Kit"/>
+          </Patch>
+        </PatchNameList>
+      </PatchBank>
+      <PatchBank Name="140-142 SFX Kits">
+        <MIDICommands>
+          <ControlChange Control="0" Value="126"/>
+          <ControlChange Control="32" Value="0"/>
+        </MIDICommands>
+        <PatchNameList>
+          <Patch Number="140" Name="140 SFX Kit 1" ProgramChange="0">
+            <UsesNoteNameList Name="SFX Kit 1"/>
+          </Patch>
+          <Patch Number="141" Name="141 SFX Kit 2" ProgramChange="1">
+            <UsesNoteNameList Name="SFX Kit 2"/>
+          </Patch>
+          <Patch Number="142" Name="142 Sound Effect Kit" ProgramChange="112">
+            <UsesNoteNameList Name="Sound Effect Kit"/>
+          </Patch>
+        </PatchNameList>
+      </PatchBank>
+    </ChannelNameSet>
+    <NoteNameList Name="Standard Kit 1">
+      <Note Number="13" Name="Surdo Mute"/>
+      <Note Number="14" Name="Surdo Open"/>
+      <Note Number="15" Name="Hi Q"/>
+      <Note Number="16" Name="Whip Slap"/>
+      <Note Number="17" Name="Scratch Push"/>
+      <Note Number="18" Name="Scratch Pull"/>
+      <Note Number="19" Name="Finger Snap"/>
+      <Note Number="20" Name="Click Noise"/>
+      <Note Number="21" Name="Metronome Click"/>
+      <Note Number="22" Name="Metronome Bell"/>
+      <Note Number="23" Name="Seq Click L"/>
+      <Note Number="24" Name="Seq Click H"/>
+      <Note Number="25" Name="Brush Tap"/>
+      <Note Number="26" Name="Brush Swirl"/>
+      <Note Number="27" Name="Brush Slap"/>
+      <Note Number="28" Name="Brush Tap Swirl"/>
+      <Note Number="29" Name="Snare Roll"/>
+      <Note Number="30" Name="Castanet"/>
+      <Note Number="31" Name="Snare H Soft"/>
+      <Note Number="32" Name="Sticks"/>
+      <Note Number="33" Name="Bass Drum Soft"/>
+      <Note Number="34" Name="Open Rim Shot"/>
+      <Note Number="35" Name="Bass Drum Hard"/>
+      <Note Number="36" Name="Bass Drum"/>
+      <Note Number="37" Name="Side Stick"/>
+      <Note Number="38" Name="Snare M"/>
+      <Note Number="39" Name="Hand Clap"/>
+      <Note Number="40" Name="Snare H Hard"/>
+      <Note Number="41" Name="Floor Tom L"/>
+      <Note Number="42" Name="Hi-Hat Closed"/>
+      <Note Number="43" Name="Floor Tom H"/>
+      <Note Number="44" Name="Hi-Hat Pedal"/>
+      <Note Number="45" Name="Low Tom"/>
+      <Note Number="46" Name="Hi-Hat Open"/>
+      <Note Number="47" Name="Mid Tom L"/>
+      <Note Number="48" Name="Mid Tom H"/>
+      <Note Number="49" Name="Crash Cymbal 1"/>
+      <Note Number="50" Name="High Tom"/>
+      <Note Number="51" Name="Ride Cymbal 1"/>
+      <Note Number="52" Name="Chinese Cymbal"/>
+      <Note Number="53" Name="Ride Cymbal Cup"/>
+      <Note Number="54" Name="Tambourine"/>
+      <Note Number="55" Name="Splash Cymbal"/>
+      <Note Number="56" Name="Cowbell"/>
+      <Note Number="57" Name="Crash Cymbal 2"/>
+      <Note Number="58" Name="Vibraslap"/>
+      <Note Number="59" Name="Ride Cymbal 2"/>
+      <Note Number="60" Name="Bongo H"/>
+      <Note Number="61" Name="Bongo L"/>
+      <Note Number="62" Name="Conga H Mute"/>
+      <Note Number="63" Name="Conga H Open"/>
+      <Note Number="64" Name="Conga L"/>
+      <Note Number="65" Name="Timbale H"/>
+      <Note Number="66" Name="Timbale L"/>
+      <Note Number="67" Name="Agogo H"/>
+      <Note Number="68" Name="Agogo L"/>
+      <Note Number="69" Name="Cabasa"/>
+      <Note Number="70" Name="Maracas"/>
+      <Note Number="71" Name="Samba Whistle H"/>
+      <Note Number="72" Name="Samba Whistle L"/>
+      <Note Number="73" Name="Guiro Short"/>
+      <Note Number="74" Name="Guiro Long"/>
+      <Note Number="75" Name="Claves"/>
+      <Note Number="76" Name="Wood Block H"/>
+      <Note Number="77" Name="Wood Block L"/>
+      <Note Number="78" Name="Cuica Mute"/>
+      <Note Number="79" Name="Cuica Open"/>
+      <Note Number="80" Name="Triangle Mute"/>
+      <Note Number="81" Name="Triangle Open"/>
+      <Note Number="82" Name="Shaker"/>
+      <Note Number="83" Name="Jingle Bell"/>
+      <Note Number="84" Name="Bell Tree"/>
+    </NoteNameList>
+    <NoteNameList Name="Standard Kit 2">
+      <Note Number="13" Name="Surdo Mute"/>
+      <Note Number="14" Name="Surdo Open"/>
+      <Note Number="15" Name="Hi Q"/>
+      <Note Number="16" Name="Whip Slap"/>
+      <Note Number="17" Name="Scratch Push"/>
+      <Note Number="18" Name="Scratch Pull"/>
+      <Note Number="19" Name="Finger Snap"/>
+      <Note Number="20" Name="Click Noise"/>
+      <Note Number="21" Name="Metronome Click"/>
+      <Note Number="22" Name="Metronome Bell"/>
+      <Note Number="23" Name="Seq Click L"/>
+      <Note Number="24" Name="Seq Click H"/>
+      <Note Number="25" Name="Brush Tap"/>
+      <Note Number="26" Name="Brush Swirl"/>
+      <Note Number="27" Name="Brush Slap"/>
+      <Note Number="28" Name="Brush Tap Swirl"/>
+      <Note Number="29" Name="Snare Roll"/>
+      <Note Number="30" Name="Castanet"/>
+      <Note Number="31" Name="Snare H Soft 2"/>
+      <Note Number="32" Name="Sticks"/>
+      <Note Number="33" Name="Bass Drum Soft"/>
+      <Note Number="34" Name="Open Rim Shot 2"/>
+      <Note Number="35" Name="Bass Drum Hard"/>
+      <Note Number="36" Name="Bass Drum 2"/>
+      <Note Number="37" Name="Side Stick"/>
+      <Note Number="38" Name="Snare M 2"/>
+      <Note Number="39" Name="Hand Clap"/>
+      <Note Number="40" Name="Snare H Hard 2"/>
+      <Note Number="41" Name="Floor Tom L"/>
+      <Note Number="42" Name="Hi-Hat Closed"/>
+      <Note Number="43" Name="Floor Tom H"/>
+      <Note Number="44" Name="Hi-Hat Pedal"/>
+      <Note Number="45" Name="Low Tom"/>
+      <Note Number="46" Name="Hi-Hat Open"/>
+      <Note Number="47" Name="Mid Tom L"/>
+      <Note Number="48" Name="Mid Tom H"/>
+      <Note Number="49" Name="Crash Cymbal 1"/>
+      <Note Number="50" Name="High Tom"/>
+      <Note Number="51" Name="Ride Cymbal 1"/>
+      <Note Number="52" Name="Chinese Cymbal"/>
+      <Note Number="53" Name="Ride Cymbal Cup"/>
+      <Note Number="54" Name="Tambourine"/>
+      <Note Number="55" Name="Splash Cymbal"/>
+      <Note Number="56" Name="Cowbell"/>
+      <Note Number="57" Name="Crash Cymbal 2"/>
+      <Note Number="58" Name="Vibraslap"/>
+      <Note Number="59" Name="Ride Cymbal 2"/>
+      <Note Number="60" Name="Bongo H"/>
+      <Note Number="61" Name="Bongo L"/>
+      <Note Number="62" Name="Conga H Mute"/>
+      <Note Number="63" Name="Conga H Open"/>
+      <Note Number="64" Name="Conga L"/>
+      <Note Number="65" Name="Timbale H"/>
+      <Note Number="66" Name="Timbale L"/>
+      <Note Number="67" Name="Agogo H"/>
+      <Note Number="68" Name="Agogo L"/>
+      <Note Number="69" Name="Cabasa"/>
+      <Note Number="70" Name="Maracas"/>
+      <Note Number="71" Name="Samba Whistle H"/>
+      <Note Number="72" Name="Samba Whistle L"/>
+      <Note Number="73" Name="Guiro Short"/>
+      <Note Number="74" Name="Guiro Long"/>
+      <Note Number="75" Name="Claves"/>
+      <Note Number="76" Name="Wood Block H"/>
+      <Note Number="77" Name="Wood Block L"/>
+      <Note Number="78" Name="Cuica Mute"/>
+      <Note Number="79" Name="Cuica Open"/>
+      <Note Number="80" Name="Triangle Mute"/>
+      <Note Number="81" Name="Triangle Open"/>
+      <Note Number="82" Name="Shaker"/>
+      <Note Number="83" Name="Jingle Bell"/>
+      <Note Number="84" Name="Bell Tree"/>
+    </NoteNameList>
+    <NoteNameList Name="Room Kit">
+      <Note Number="13" Name="Surdo Mute"/>
+      <Note Number="14" Name="Surdo Open"/>
+      <Note Number="15" Name="Hi Q"/>
+      <Note Number="16" Name="Whip Slap"/>
+      <Note Number="17" Name="Scratch Push"/>
+      <Note Number="18" Name="Scratch Pull"/>
+      <Note Number="19" Name="Finger Snap"/>
+      <Note Number="20" Name="Click Noise"/>
+      <Note Number="21" Name="Metronome Click"/>
+      <Note Number="22" Name="Metronome Bell"/>
+      <Note Number="23" Name="Seq Click L"/>
+      <Note Number="24" Name="Seq Click H"/>
+      <Note Number="25" Name="Brush Tap"/>
+      <Note Number="26" Name="Brush Swirl"/>
+      <Note Number="27" Name="Brush Slap"/>
+      <Note Number="28" Name="Brush Tap Swirl"/>
+      <Note Number="29" Name="Snare Roll"/>
+      <Note Number="30" Name="Castanet"/>
+      <Note Number="31" Name="Snare H Soft"/>
+      <Note Number="32" Name="Sticks"/>
+      <Note Number="33" Name="Bass Drum Soft"/>
+      <Note Number="34" Name="Open Rim Shot"/>
+      <Note Number="35" Name="Bass Drum Hard"/>
+      <Note Number="36" Name="Bass Drum"/>
+      <Note Number="37" Name="Side Stick"/>
+      <Note Number="38" Name="SD Room L"/>
+      <Note Number="39" Name="Hand Clap"/>
+      <Note Number="40" Name="SD Room H"/>
+      <Note Number="41" Name="Room Tom 1"/>
+      <Note Number="42" Name="Hi-Hat Closed"/>
+      <Note Number="43" Name="Room Tom 2"/>
+      <Note Number="44" Name="Hi-Hat Pedal"/>
+      <Note Number="45" Name="Room Tom 3"/>
+      <Note Number="46" Name="Hi-Hat Open"/>
+      <Note Number="47" Name="Room Tom 4"/>
+      <Note Number="48" Name="Room Tom 5"/>
+      <Note Number="49" Name="Crash Cymbal 1"/>
+      <Note Number="50" Name="Room Tom 6"/>
+      <Note Number="51" Name="Ride Cymbal 1"/>
+      <Note Number="52" Name="Chinese Cymbal"/>
+      <Note Number="53" Name="Ride Cymbal Cup"/>
+      <Note Number="54" Name="Tambourine"/>
+      <Note Number="55" Name="Splash Cymbal"/>
+      <Note Number="56" Name="Cowbell"/>
+      <Note Number="57" Name="Crash Cymbal 2"/>
+      <Note Number="58" Name="Vibraslap"/>
+      <Note Number="59" Name="Ride Cymbal 2"/>
+      <Note Number="60" Name="Bongo H"/>
+      <Note Number="61" Name="Bongo L"/>
+      <Note Number="62" Name="Conga H Mute"/>
+      <Note Number="63" Name="Conga H Open"/>
+      <Note Number="64" Name="Conga L"/>
+      <Note Number="65" Name="Timbale H"/>
+      <Note Number="66" Name="Timbale L"/>
+      <Note Number="67" Name="Agogo H"/>
+      <Note Number="68" Name="Agogo L"/>
+      <Note Number="69" Name="Cabasa"/>
+      <Note Number="70" Name="Maracas"/>
+      <Note Number="71" Name="Samba Whistle H"/>
+      <Note Number="72" Name="Samba Whistle L"/>
+      <Note Number="73" Name="Guiro Short"/>
+      <Note Number="74" Name="Guiro Long"/>
+      <Note Number="75" Name="Claves"/>
+      <Note Number="76" Name="Wood Block H"/>
+      <Note Number="77" Name="Wood Block L"/>
+      <Note Number="78" Name="Cuica Mute"/>
+      <Note Number="79" Name="Cuica Open"/>
+      <Note Number="80" Name="Triangle Mute"/>
+      <Note Number="81" Name="Triangle Open"/>
+      <Note Number="82" Name="Shaker"/>
+      <Note Number="83" Name="Jingle Bell"/>
+      <Note Number="84" Name="Bell Tree"/>
+    </NoteNameList>
+    <NoteNameList Name="Rock Kit">
+      <Note Number="13" Name="Surdo Mute"/>
+      <Note Number="14" Name="Surdo Open"/>
+      <Note Number="15" Name="Hi Q"/>
+      <Note Number="16" Name="Whip Slap"/>
+      <Note Number="17" Name="Scratch Push"/>
+      <Note Number="18" Name="Scratch Pull"/>
+      <Note Number="19" Name="Finger Snap"/>
+      <Note Number="20" Name="Click Noise"/>
+      <Note Number="21" Name="Metronome Click"/>
+      <Note Number="22" Name="Metronome Bell"/>
+      <Note Number="23" Name="Seq Click L"/>
+      <Note Number="24" Name="Seq Click H"/>
+      <Note Number="25" Name="Brush Tap"/>
+      <Note Number="26" Name="Brush Swirl"/>
+      <Note Number="27" Name="Brush Slap"/>
+      <Note Number="28" Name="Brush Tap Swirl"/>
+      <Note Number="29" Name="Snare Roll"/>
+      <Note Number="30" Name="Castanet"/>
+      <Note Number="31" Name="SD Rock H"/>
+      <Note Number="32" Name="Sticks"/>
+      <Note Number="33" Name="Bass Drum Soft"/>
+      <Note Number="34" Name="Open Rim Shot"/>
+      <Note Number="35" Name="Bass Drum H"/>
+      <Note Number="36" Name="BD Rock"/>
+      <Note Number="37" Name="Side Stick"/>
+      <Note Number="38" Name="SD Rock L"/>
+      <Note Number="39" Name="Hand Clap"/>
+      <Note Number="40" Name="SD Rock Rim"/>
+      <Note Number="41" Name="Rock Tom 1"/>
+      <Note Number="42" Name="Hi-Hat Closed"/>
+      <Note Number="43" Name="Rock Tom 2"/>
+      <Note Number="44" Name="Hi-Hat Pedal"/>
+      <Note Number="45" Name="Rock Tom 3"/>
+      <Note Number="46" Name="Hi-Hat Open"/>
+      <Note Number="47" Name="Rock Tom 4"/>
+      <Note Number="48" Name="Rock Tom 5"/>
+      <Note Number="49" Name="Crash Cymbal 1"/>
+      <Note Number="50" Name="Rock Tom 6"/>
+      <Note Number="51" Name="Ride Cymbal 1"/>
+      <Note Number="52" Name="Chinese Cymbal"/>
+      <Note Number="53" Name="Ride Cymbal Cup"/>
+      <Note Number="54" Name="Tambourine"/>
+      <Note Number="55" Name="Splash Cymbal"/>
+      <Note Number="56" Name="Cowbell"/>
+      <Note Number="57" Name="Crash Cymbal 2"/>
+      <Note Number="58" Name="Vibraslap"/>
+      <Note Number="59" Name="Ride Cymbal 2"/>
+      <Note Number="60" Name="Bongo H"/>
+      <Note Number="61" Name="Bongo L"/>
+      <Note Number="62" Name="Conga H Mute"/>
+      <Note Number="63" Name="Conga H Open"/>
+      <Note Number="64" Name="Conga L"/>
+      <Note Number="65" Name="Timbale H"/>
+      <Note Number="66" Name="Timbale L"/>
+      <Note Number="67" Name="Agogo H"/>
+      <Note Number="68" Name="Agogo L"/>
+      <Note Number="69" Name="Cabasa"/>
+      <Note Number="70" Name="Maracas"/>
+      <Note Number="71" Name="Samba Whistle H"/>
+      <Note Number="72" Name="Samba Whistle L"/>
+      <Note Number="73" Name="Guiro Short"/>
+      <Note Number="74" Name="Guiro Long"/>
+      <Note Number="75" Name="Claves"/>
+      <Note Number="76" Name="Wood Block H"/>
+      <Note Number="77" Name="Wood Block L"/>
+      <Note Number="78" Name="Cuica Mute"/>
+      <Note Number="79" Name="Cuica Open"/>
+      <Note Number="80" Name="Triangle Mute"/>
+      <Note Number="81" Name="Triangle Open"/>
+      <Note Number="82" Name="Shaker"/>
+      <Note Number="83" Name="Jingle Bell"/>
+      <Note Number="84" Name="Bell Tree"/>
+    </NoteNameList>
+    <NoteNameList Name="Electronic Kit">
+      <Note Number="13" Name="Surdo Mute"/>
+      <Note Number="14" Name="Surdo Open"/>
+      <Note Number="15" Name="Hi Q"/>
+      <Note Number="16" Name="Whip Slap"/>
+      <Note Number="17" Name="Scratch Push"/>
+      <Note Number="18" Name="Scratch Pull"/>
+      <Note Number="19" Name="Finger Snap"/>
+      <Note Number="20" Name="Click Noise"/>
+      <Note Number="21" Name="Metronome Click"/>
+      <Note Number="22" Name="Metronome Bell"/>
+      <Note Number="23" Name="Seq Click L"/>
+      <Note Number="24" Name="Seq Click H"/>
+      <Note Number="25" Name="Brush Tap"/>
+      <Note Number="26" Name="Brush Swirl"/>
+      <Note Number="27" Name="Brush Slap"/>
+      <Note Number="28" Name="Reverse Cymbal"/>
+      <Note Number="29" Name="Snare Roll"/>
+      <Note Number="30" Name="Hi Q 2"/>
+      <Note Number="31" Name="Snare L"/>
+      <Note Number="32" Name="Sticks"/>
+      <Note Number="33" Name="Bass Drum H"/>
+      <Note Number="34" Name="Open Rim Shot"/>
+      <Note Number="35" Name="BD Rock"/>
+      <Note Number="36" Name="BD Gate"/>
+      <Note Number="37" Name="Side Stick"/>
+      <Note Number="38" Name="SD Rock L"/>
+      <Note Number="39" Name="Hand Clap"/>
+      <Note Number="40" Name="SD Rock H"/>
+      <Note Number="41" Name="E Tom 1"/>
+      <Note Number="42" Name="Hi-Hat Closed"/>
+      <Note Number="43" Name="E Tom 2"/>
+      <Note Number="44" Name="Hi-Hat Pedal"/>
+      <Note Number="45" Name="E Tom 3"/>
+      <Note Number="46" Name="Hi-Hat Open"/>
+      <Note Number="47" Name="E Tom 4"/>
+      <Note Number="48" Name="E Tom 5"/>
+      <Note Number="49" Name="Crash Cymbal 1"/>
+      <Note Number="50" Name="E Tom 6"/>
+      <Note Number="51" Name="Ride Cymbal 1"/>
+      <Note Number="52" Name="Chinese Cymbal"/>
+      <Note Number="53" Name="Ride Cymbal Cup"/>
+      <Note Number="54" Name="Tambourine"/>
+      <Note Number="55" Name="Splash Cymbal"/>
+      <Note Number="56" Name="Cowbell"/>
+      <Note Number="57" Name="Crash Cymbal 2"/>
+      <Note Number="58" Name="Vibraslap"/>
+      <Note Number="59" Name="Ride Cymbal 2"/>
+      <Note Number="60" Name="Bongo H"/>
+      <Note Number="61" Name="Bongo L"/>
+      <Note Number="62" Name="Conga H Mute"/>
+      <Note Number="63" Name="Conga H Open"/>
+      <Note Number="64" Name="Conga L"/>
+      <Note Number="65" Name="Timbale H"/>
+      <Note Number="66" Name="Timbale L"/>
+      <Note Number="67" Name="Agogo H"/>
+      <Note Number="68" Name="Agogo L"/>
+      <Note Number="69" Name="Cabasa"/>
+      <Note Number="70" Name="Maracas"/>
+      <Note Number="71" Name="Samba Whistle H"/>
+      <Note Number="72" Name="Samba Whistle L"/>
+      <Note Number="73" Name="Guiro Short"/>
+      <Note Number="74" Name="Guiro Long"/>
+      <Note Number="75" Name="Claves"/>
+      <Note Number="76" Name="Wood Block H"/>
+      <Note Number="77" Name="Wood Block L"/>
+      <Note Number="78" Name="Scratch Push"/>
+      <Note Number="79" Name="Scratch Pull"/>
+      <Note Number="80" Name="Triangle Mute"/>
+      <Note Number="81" Name="Triangle Open"/>
+      <Note Number="82" Name="Shaker"/>
+      <Note Number="83" Name="Jingle Bell"/>
+      <Note Number="84" Name="Bell Tree"/>
+    </NoteNameList>
+    <NoteNameList Name="Analog Kit">
+      <Note Number="13" Name="Surdo Mute"/>
+      <Note Number="14" Name="Surdo Open"/>
+      <Note Number="15" Name="Hi Q"/>
+      <Note Number="16" Name="Whip Slap"/>
+      <Note Number="17" Name="Scratch Push"/>
+      <Note Number="18" Name="Scratch Pull"/>
+      <Note Number="19" Name="Finger Snap"/>
+      <Note Number="20" Name="Click Noise"/>
+      <Note Number="21" Name="Metronome Click"/>
+      <Note Number="22" Name="Metronome Bell"/>
+      <Note Number="23" Name="Seq Click L"/>
+      <Note Number="24" Name="Seq Click H"/>
+      <Note Number="25" Name="Brush Tap"/>
+      <Note Number="26" Name="Brush Swirl"/>
+      <Note Number="27" Name="Brush Slap"/>
+      <Note Number="28" Name="Reverse Cymbal"/>
+      <Note Number="29" Name="Snare Roll"/>
+      <Note Number="30" Name="Hi Q 2"/>
+      <Note Number="31" Name="SD Rock H"/>
+      <Note Number="32" Name="Sticks"/>
+      <Note Number="33" Name="Bass Drum H"/>
+      <Note Number="34" Name="Open Rim Shot"/>
+      <Note Number="35" Name="BD Analog L"/>
+      <Note Number="36" Name="BD Analog H"/>
+      <Note Number="37" Name="Analog Side Stick"/>
+      <Note Number="38" Name="Analog Snare 1"/>
+      <Note Number="39" Name="Hand Clap"/>
+      <Note Number="40" Name="Analog Snare 2"/>
+      <Note Number="41" Name="Analog Tom 1"/>
+      <Note Number="42" Name="Analog HH Closed 1"/>
+      <Note Number="43" Name="Analog Tom 2"/>
+      <Note Number="44" Name="Analog HH Closed 2"/>
+      <Note Number="45" Name="Analog Tom 3"/>
+      <Note Number="46" Name="Analog HH Open"/>
+      <Note Number="47" Name="Analog Tom 4"/>
+      <Note Number="48" Name="Analog Tom 5"/>
+      <Note Number="49" Name="Analog Cymbal"/>
+      <Note Number="50" Name="Analog Tom 6"/>
+      <Note Number="51" Name="Ride Cymbal 1"/>
+      <Note Number="52" Name="Chinese Cymbal"/>
+      <Note Number="53" Name="Ride Cymbal Cup"/>
+      <Note Number="54" Name="Tambourine"/>
+      <Note Number="55" Name="Splash Cymbal"/>
+      <Note Number="56" Name="Analog Cowbell"/>
+      <Note Number="57" Name="Crash Cymbal 2"/>
+      <Note Number="58" Name="Vibraslap"/>
+      <Note Number="59" Name="Ride Cymbal 2"/>
+      <Note Number="60" Name="Bongo H"/>
+      <Note Number="61" Name="Bongo L"/>
+      <Note Number="62" Name="Analog Conga H"/>
+      <Note Number="63" Name="Analog Conga M"/>
+      <Note Number="64" Name="Analog Conga L"/>
+      <Note Number="65" Name="Timbale H"/>
+      <Note Number="66" Name="Timbale L"/>
+      <Note Number="67" Name="Agogo H"/>
+      <Note Number="68" Name="Agogo L"/>
+      <Note Number="69" Name="Cabasa"/>
+      <Note Number="70" Name="Analog Maracas"/>
+      <Note Number="71" Name="Samba Whistle H"/>
+      <Note Number="72" Name="Samba Whistle L"/>
+      <Note Number="73" Name="Guiro Short"/>
+      <Note Number="74" Name="Guiro Long"/>
+      <Note Number="75" Name="Analog Claves"/>
+      <Note Number="76" Name="Wood Block H"/>
+      <Note Number="77" Name="Wood Block L"/>
+      <Note Number="78" Name="Scratch Push"/>
+      <Note Number="79" Name="Scratch Pull"/>
+      <Note Number="80" Name="Triangle Mute"/>
+      <Note Number="81" Name="Triangle Open"/>
+      <Note Number="82" Name="Shaker"/>
+      <Note Number="83" Name="Jingle Bell"/>
+      <Note Number="84" Name="Bell Tree"/>
+    </NoteNameList>
+    <NoteNameList Name="Dance Kit">
+      <Note Number="13" Name="Surdo Mute"/>
+      <Note Number="14" Name="Surdo Open"/>
+      <Note Number="15" Name="Hi Q"/>
+      <Note Number="16" Name="Whip Slap"/>
+      <Note Number="17" Name="Scratch Push"/>
+      <Note Number="18" Name="Scratch Pull"/>
+      <Note Number="19" Name="Finger Snap"/>
+      <Note Number="20" Name="Click Noise"/>
+      <Note Number="21" Name="Metronome Click"/>
+      <Note Number="22" Name="Metronome Bell"/>
+      <Note Number="23" Name="Seq Click L"/>
+      <Note Number="24" Name="Seq Click H"/>
+      <Note Number="25" Name="Brush Tap"/>
+      <Note Number="26" Name="Brush Swirl"/>
+      <Note Number="27" Name="Brush Slap"/>
+      <Note Number="28" Name="Reverse Cymbal"/>
+      <Note Number="29" Name="Snare Roll"/>
+      <Note Number="30" Name="Hi Q 2"/>
+      <Note Number="31" Name="AnSD Snappy"/>
+      <Note Number="32" Name="Sticks"/>
+      <Note Number="33" Name="AnBD Dance-1"/>
+      <Note Number="34" Name="AnSD OpenRim"/>
+      <Note Number="35" Name="AnBD Dance-2"/>
+      <Note Number="36" Name="AnBD Dance-3"/>
+      <Note Number="37" Name="Analog Side Stick"/>
+      <Note Number="38" Name="AnSD Q"/>
+      <Note Number="39" Name="Hand Clap"/>
+      <Note Number="40" Name="AnSD Ana+Acoustic"/>
+      <Note Number="41" Name="Analog Tom 1"/>
+      <Note Number="42" Name="Analog HH Closed 3"/>
+      <Note Number="43" Name="Analog Tom 2"/>
+      <Note Number="44" Name="Analog HH Closed 4"/>
+      <Note Number="45" Name="Analog Tom 3"/>
+      <Note Number="46" Name="Analog HH Open 2"/>
+      <Note Number="47" Name="Analog Tom 4"/>
+      <Note Number="48" Name="Analog Tom 5"/>
+      <Note Number="49" Name="Analog Cymbal"/>
+      <Note Number="50" Name="Analog Tom 6"/>
+      <Note Number="51" Name="Ride Cymbal 1"/>
+      <Note Number="52" Name="Chinese Cymbal"/>
+      <Note Number="53" Name="Ride Cymbal Cup"/>
+      <Note Number="54" Name="Tambourine"/>
+      <Note Number="55" Name="Splash Cymbal"/>
+      <Note Number="56" Name="Analog Cowbell"/>
+      <Note Number="57" Name="Crash Cymbal 2"/>
+      <Note Number="58" Name="Vibraslap"/>
+      <Note Number="59" Name="Ride Cymbal 2"/>
+      <Note Number="60" Name="Bongo H"/>
+      <Note Number="61" Name="Bongo L"/>
+      <Note Number="62" Name="Analog Conga H"/>
+      <Note Number="63" Name="Analog Conga M"/>
+      <Note Number="64" Name="Analog Conga L"/>
+      <Note Number="65" Name="Timbale H"/>
+      <Note Number="66" Name="Timbale L"/>
+      <Note Number="67" Name="Agogo H"/>
+      <Note Number="68" Name="Agogo L"/>
+      <Note Number="69" Name="Cabasa"/>
+      <Note Number="70" Name="Analog Maracas"/>
+      <Note Number="71" Name="Samba Whistle H"/>
+      <Note Number="72" Name="Samba Whistle L"/>
+      <Note Number="73" Name="Guiro Short"/>
+      <Note Number="74" Name="Guiro Long"/>
+      <Note Number="75" Name="Analog Claves"/>
+      <Note Number="76" Name="Wood Block H"/>
+      <Note Number="77" Name="Wood Block L"/>
+      <Note Number="78" Name="Scratch Push"/>
+      <Note Number="79" Name="Scratch Pull"/>
+      <Note Number="80" Name="Triangle Mute"/>
+      <Note Number="81" Name="Triangle Open"/>
+      <Note Number="82" Name="Shaker"/>
+      <Note Number="83" Name="Jingle Bell"/>
+      <Note Number="84" Name="Bell Tree"/>
+    </NoteNameList>
+    <NoteNameList Name="Jazz Kit">
+      <Note Number="13" Name="Surdo Mute"/>
+      <Note Number="14" Name="Surdo Open"/>
+      <Note Number="15" Name="Hi Q"/>
+      <Note Number="16" Name="Whip Slap"/>
+      <Note Number="17" Name="Scratch Push"/>
+      <Note Number="18" Name="Scratch Pull"/>
+      <Note Number="19" Name="Finger Snap"/>
+      <Note Number="20" Name="Click Noise"/>
+      <Note Number="21" Name="Metronome Click"/>
+      <Note Number="22" Name="Metronome Bell"/>
+      <Note Number="23" Name="Seq Click L"/>
+      <Note Number="24" Name="Seq Click H"/>
+      <Note Number="25" Name="Brush Tap"/>
+      <Note Number="26" Name="Brush Swirl"/>
+      <Note Number="27" Name="Brush Slap"/>
+      <Note Number="28" Name="Brush Tap Swirl"/>
+      <Note Number="29" Name="Snare Roll"/>
+      <Note Number="30" Name="Castanet"/>
+      <Note Number="31" Name="SD Jazz H Light"/>
+      <Note Number="32" Name="Sticks"/>
+      <Note Number="33" Name="Bass Drum Soft"/>
+      <Note Number="34" Name="Open Rim Shot"/>
+      <Note Number="35" Name="Bass Drum Hard"/>
+      <Note Number="36" Name="BD Jazz"/>
+      <Note Number="37" Name="Side Stick"/>
+      <Note Number="38" Name="SD Jazz L"/>
+      <Note Number="39" Name="Hand Clap"/>
+      <Note Number="40" Name="SD Jazz M"/>
+      <Note Number="41" Name="Jazz Tom 1"/>
+      <Note Number="42" Name="Hi-Hat Closed"/>
+      <Note Number="43" Name="Jazz Tom 2"/>
+      <Note Number="44" Name="Hi-Hat Pedal"/>
+      <Note Number="45" Name="Jazz Tom 3"/>
+      <Note Number="46" Name="Hi-Hat Open"/>
+      <Note Number="47" Name="Jazz Tom 4"/>
+      <Note Number="48" Name="Jazz Tom 5"/>
+      <Note Number="49" Name="Crash Cymbal 1"/>
+      <Note Number="50" Name="Jazz Tom 6"/>
+      <Note Number="51" Name="Ride Cymbal 1"/>
+      <Note Number="52" Name="Chinese Cymbal"/>
+      <Note Number="53" Name="Ride Cymbal Cup"/>
+      <Note Number="54" Name="Tambourine"/>
+      <Note Number="55" Name="Splash Cymbal"/>
+      <Note Number="56" Name="Cowbell"/>
+      <Note Number="57" Name="Crash Cymbal 2"/>
+      <Note Number="58" Name="Vibraslap"/>
+      <Note Number="59" Name="Ride Cymbal 2"/>
+      <Note Number="60" Name="Bongo H"/>
+      <Note Number="61" Name="Bongo L"/>
+      <Note Number="62" Name="Conga H Mute"/>
+      <Note Number="63" Name="Conga H Open"/>
+      <Note Number="64" Name="Conga L"/>
+      <Note Number="65" Name="Timbale H"/>
+      <Note Number="66" Name="Timbale L"/>
+      <Note Number="67" Name="Agogo H"/>
+      <Note Number="68" Name="Agogo L"/>
+      <Note Number="69" Name="Cabasa"/>
+      <Note Number="70" Name="Maracas"/>
+      <Note Number="71" Name="Samba Whistle H"/>
+      <Note Number="72" Name="Samba Whistle L"/>
+      <Note Number="73" Name="Guiro Short"/>
+      <Note Number="74" Name="Guiro Long"/>
+      <Note Number="75" Name="Claves"/>
+      <Note Number="76" Name="Wood Block H"/>
+      <Note Number="77" Name="Wood Block L"/>
+      <Note Number="78" Name="Cuica Mute"/>
+      <Note Number="79" Name="Cuica Open"/>
+      <Note Number="80" Name="Triangle Mute"/>
+      <Note Number="81" Name="Triangle Open"/>
+      <Note Number="82" Name="Shaker"/>
+      <Note Number="83" Name="Jingle Bell"/>
+      <Note Number="84" Name="Bell Tree"/>
+    </NoteNameList>
+    <NoteNameList Name="Brush Kit">
+      <Note Number="13" Name="Surdo Mute"/>
+      <Note Number="14" Name="Surdo Open"/>
+      <Note Number="15" Name="Hi Q"/>
+      <Note Number="16" Name="Whip Slap"/>
+      <Note Number="17" Name="Scratch Push"/>
+      <Note Number="18" Name="Scratch Pull"/>
+      <Note Number="19" Name="Finger Snap"/>
+      <Note Number="20" Name="Click Noise"/>
+      <Note Number="21" Name="Metronome Click"/>
+      <Note Number="22" Name="Metronome Bell"/>
+      <Note Number="23" Name="Seq Click L"/>
+      <Note Number="24" Name="Seq Click H"/>
+      <Note Number="25" Name="Brush Tap"/>
+      <Note Number="26" Name="Brush Swirl"/>
+      <Note Number="27" Name="Brush Slap"/>
+      <Note Number="28" Name="Brush Tap Swirl"/>
+      <Note Number="29" Name="Snare Roll"/>
+      <Note Number="30" Name="Castanet"/>
+      <Note Number="31" Name="Brush Slap L"/>
+      <Note Number="32" Name="Sticks"/>
+      <Note Number="33" Name="Bass Drum Soft"/>
+      <Note Number="34" Name="Open Rim Shot"/>
+      <Note Number="35" Name="Bass Drum Hard"/>
+      <Note Number="36" Name="BD Jazz"/>
+      <Note Number="37" Name="Side Stick"/>
+      <Note Number="38" Name="Brush Slap"/>
+      <Note Number="39" Name="Hand Clap"/>
+      <Note Number="40" Name="Brush Tap"/>
+      <Note Number="41" Name="Brush Tom 1"/>
+      <Note Number="42" Name="Hi-Hat Closed"/>
+      <Note Number="43" Name="Brush Tom 2"/>
+      <Note Number="44" Name="Hi-Hat Pedal"/>
+      <Note Number="45" Name="Brush Tom 3"/>
+      <Note Number="46" Name="Hi-Hat Open"/>
+      <Note Number="47" Name="Brush Tom 4"/>
+      <Note Number="48" Name="Brush Tom 5"/>
+      <Note Number="49" Name="Crash Cymbal 1"/>
+      <Note Number="50" Name="Brush Tom 6"/>
+      <Note Number="51" Name="Ride Cymbal 1"/>
+      <Note Number="52" Name="Chinese Cymbal"/>
+      <Note Number="53" Name="Ride Cymbal Cup"/>
+      <Note Number="54" Name="Tambourine"/>
+      <Note Number="55" Name="Splash Cymbal"/>
+      <Note Number="56" Name="Cowbell"/>
+      <Note Number="57" Name="Crash Cymbal 2"/>
+      <Note Number="58" Name="Vibraslap"/>
+      <Note Number="59" Name="Ride Cymbal 2"/>
+      <Note Number="60" Name="Bongo H"/>
+      <Note Number="61" Name="Bongo L"/>
+      <Note Number="62" Name="Conga H Mute"/>
+      <Note Number="63" Name="Conga H Open"/>
+      <Note Number="64" Name="Conga L"/>
+      <Note Number="65" Name="Timbale H"/>
+      <Note Number="66" Name="Timbale L"/>
+      <Note Number="67" Name="Agogo H"/>
+      <Note Number="68" Name="Agogo L"/>
+      <Note Number="69" Name="Cabasa"/>
+      <Note Number="70" Name="Maracas"/>
+      <Note Number="71" Name="Samba Whistle H"/>
+      <Note Number="72" Name="Samba Whistle L"/>
+      <Note Number="73" Name="Guiro Short"/>
+      <Note Number="74" Name="Guiro Long"/>
+      <Note Number="75" Name="Claves"/>
+      <Note Number="76" Name="Wood Block H"/>
+      <Note Number="77" Name="Wood Block L"/>
+      <Note Number="78" Name="Cuica Mute"/>
+      <Note Number="79" Name="Cuica Open"/>
+      <Note Number="80" Name="Triangle Mute"/>
+      <Note Number="81" Name="Triangle Open"/>
+      <Note Number="82" Name="Shaker"/>
+      <Note Number="83" Name="Jingle Bell"/>
+      <Note Number="84" Name="Bell Tree"/>
+    </NoteNameList>
+    <NoteNameList Name="Symphony Kit">
+      <Note Number="13" Name="Surdo Mute"/>
+      <Note Number="14" Name="Surdo Open"/>
+      <Note Number="15" Name="Hi Q"/>
+      <Note Number="16" Name="Whip Slap"/>
+      <Note Number="17" Name="Scratch Push"/>
+      <Note Number="18" Name="Scratch Pull"/>
+      <Note Number="19" Name="Finger Snap"/>
+      <Note Number="20" Name="Click Noise"/>
+      <Note Number="21" Name="Metronome Click"/>
+      <Note Number="22" Name="Metronome Bell"/>
+      <Note Number="23" Name="Seq Click L"/>
+      <Note Number="24" Name="Seq Click H"/>
+      <Note Number="25" Name="Brush Tap"/>
+      <Note Number="26" Name="Brush Swirl"/>
+      <Note Number="27" Name="Brush Slap"/>
+      <Note Number="28" Name="Brush Tap Swirl"/>
+      <Note Number="29" Name="Snare Roll"/>
+      <Note Number="30" Name="Castanet"/>
+      <Note Number="31" Name="Snare H Soft"/>
+      <Note Number="32" Name="Sticks"/>
+      <Note Number="33" Name="Bass Drum L"/>
+      <Note Number="34" Name="Open Rim Shot"/>
+      <Note Number="35" Name="Gran Cassa"/>
+      <Note Number="36" Name="Gran Cassa Mute"/>
+      <Note Number="37" Name="Side Stick"/>
+      <Note Number="38" Name="Marching Sn M"/>
+      <Note Number="39" Name="Hand Clap"/>
+      <Note Number="40" Name="Marching Sn H"/>
+      <Note Number="41" Name="Jazz Tom 1"/>
+      <Note Number="42" Name="Hi-Hat Closed"/>
+      <Note Number="43" Name="Jazz Tom 2"/>
+      <Note Number="44" Name="Hi-Hat Pedal"/>
+      <Note Number="45" Name="Jazz Tom 3"/>
+      <Note Number="46" Name="Hi-Hat Open"/>
+      <Note Number="47" Name="Jazz Tom 4"/>
+      <Note Number="48" Name="Jazz Tom 5"/>
+      <Note Number="49" Name="Hand Cym. L"/>
+      <Note Number="50" Name="Jazz Tom 6"/>
+      <Note Number="51" Name="Hand Cym.Short L"/>
+      <Note Number="52" Name="Chinese Cymbal"/>
+      <Note Number="53" Name="Ride Cymbal Cup"/>
+      <Note Number="54" Name="Tambourine"/>
+      <Note Number="55" Name="Splash Cymbal"/>
+      <Note Number="56" Name="Cowbell"/>
+      <Note Number="57" Name="Hand Cym. H"/>
+      <Note Number="58" Name="Vibraslap"/>
+      <Note Number="59" Name="Hand Cym.Short H"/>
+      <Note Number="60" Name="Bongo H"/>
+      <Note Number="61" Name="Bongo L"/>
+      <Note Number="62" Name="Conga H Mute"/>
+      <Note Number="63" Name="Conga H Open"/>
+      <Note Number="64" Name="Conga L"/>
+      <Note Number="65" Name="Timbale H"/>
+      <Note Number="66" Name="Timbale L"/>
+      <Note Number="67" Name="Agogo H"/>
+      <Note Number="68" Name="Agogo L"/>
+      <Note Number="69" Name="Cabasa"/>
+      <Note Number="70" Name="Maracas"/>
+      <Note Number="71" Name="Samba Whistle H"/>
+      <Note Number="72" Name="Samba Whistle L"/>
+      <Note Number="73" Name="Guiro Short"/>
+      <Note Number="74" Name="Guiro Long"/>
+      <Note Number="75" Name="Claves"/>
+      <Note Number="76" Name="Wood Block H"/>
+      <Note Number="77" Name="Wood Block L"/>
+      <Note Number="78" Name="Cuica Mute"/>
+      <Note Number="79" Name="Cuica Open"/>
+      <Note Number="80" Name="Triangle Mute"/>
+      <Note Number="81" Name="Triangle Open"/>
+      <Note Number="82" Name="Shaker"/>
+      <Note Number="83" Name="Jingle Bell"/>
+      <Note Number="84" Name="Bell Tree"/>
+    </NoteNameList>
+    <NoteNameList Name="SFX Kit 1">
+      <Note Number="36" Name="Cutting Noise"/>
+      <Note Number="37" Name="Cutting Noise 2"/>
+      <Note Number="39" Name="String Slap"/>
+      <Note Number="52" Name="Flute Key Click"/>
+      <Note Number="68" Name="Shower"/>
+      <Note Number="69" Name="Thunder"/>
+      <Note Number="70" Name="Wind"/>
+      <Note Number="71" Name="Stream"/>
+      <Note Number="72" Name="Bubble"/>
+      <Note Number="73" Name="Feed"/>
+      <Note Number="84" Name="Dog"/>
+      <Note Number="85" Name="Horse"/>
+      <Note Number="86" Name="Bird Tweet 2"/>
+      <Note Number="91" Name="Maou"/>
+    </NoteNameList>
+    <NoteNameList Name="SFX Kit 2">
+      <Note Number="36" Name="Phone Call"/>
+      <Note Number="37" Name="Door Squeak"/>
+      <Note Number="38" Name="Door Slam"/>
+      <Note Number="39" Name="Scratch Cut"/>
+      <Note Number="40" Name="Scratch"/>
+      <Note Number="41" Name="Wind Chime"/>
+      <Note Number="42" Name="Telephone Ring 2"/>
+      <Note Number="52" Name="Car Engine Ignition"/>
+      <Note Number="53" Name="Car Tires Squeal"/>
+      <Note Number="54" Name="Car Passing"/>
+      <Note Number="55" Name="Car Crash"/>
+      <Note Number="56" Name="Siren"/>
+      <Note Number="57" Name="Train"/>
+      <Note Number="58" Name="Jet Plane"/>
+      <Note Number="59" Name="Starship"/>
+      <Note Number="60" Name="Burst"/>
+      <Note Number="61" Name="Roller Coaster"/>
+      <Note Number="62" Name="Submarine"/>
+      <Note Number="68" Name="Laugh"/>
+      <Note Number="69" Name="Scream"/>
+      <Note Number="70" Name="Punch"/>
+      <Note Number="71" Name="Heartbeat"/>
+      <Note Number="72" Name="Footsteps"/>
+      <Note Number="84" Name="Machine Gun"/>
+      <Note Number="85" Name="Laser Gun"/>
+      <Note Number="86" Name="Explosion"/>
+      <Note Number="87" Name="Firework"/>
+    </NoteNameList>
+    <NoteNameList Name="Sound Effect Kit">
+      <Note Number="24" Name="Drum Loop"/>
+      <Note Number="25" Name="Drum Loop"/>
+      <Note Number="26" Name="Drum Loop"/>
+      <Note Number="27" Name="Drum Loop"/>
+      <Note Number="28" Name="Drum Loop"/>
+      <Note Number="29" Name="Drum Loop"/>
+      <Note Number="30" Name="Drum Loop"/>
+      <Note Number="31" Name="Drum Loop"/>
+      <Note Number="32" Name="Drum Loop"/>
+      <Note Number="33" Name="Drum Loop"/>
+      <Note Number="34" Name="Drum Loop"/>
+      <Note Number="35" Name="Drum Loop"/>
+      <Note Number="36" Name="Heartbeat"/>
+      <Note Number="37" Name="Footsteps"/>
+      <Note Number="38" Name="Door Squeak"/>
+      <Note Number="39" Name="Door Slam"/>
+      <Note Number="40" Name="Applause"/>
+      <Note Number="41" Name="Camera"/>
+      <Note Number="42" Name="Horn"/>
+      <Note Number="43" Name="Hiccup"/>
+      <Note Number="44" Name="Cuckoo Clock"/>
+      <Note Number="45" Name="Stream"/>
+      <Note Number="46" Name="Frog"/>
+      <Note Number="47" Name="Rooster"/>
+      <Note Number="48" Name="Dog"/>
+      <Note Number="49" Name="Cat"/>
+      <Note Number="50" Name="Owl"/>
+      <Note Number="51" Name="Horse Gallop"/>
+      <Note Number="52" Name="Horse Neigh"/>
+      <Note Number="53" Name="Cow"/>
+      <Note Number="54" Name="Lion"/>
+      <Note Number="55" Name="Scratch"/>
+      <Note Number="56" Name="Yo!"/>
+      <Note Number="57" Name="Go!"/>
+      <Note Number="58" Name="Get up!"/>
+      <Note Number="59" Name="Whoow!"/>
+      <Note Number="60" Name="Huuaah!"/>
+      <Note Number="61" Name="Huuaah!"/>
+      <Note Number="62" Name="Huuaah!"/>
+      <Note Number="63" Name="Huuaah!"/>
+      <Note Number="64" Name="Huuaah!"/>
+      <Note Number="65" Name="Huuaah!"/>
+      <Note Number="66" Name="Huuaah!"/>
+      <Note Number="67" Name="Huuaah!"/>
+      <Note Number="68" Name="Huuaah!"/>
+      <Note Number="69" Name="Huuaah!"/>
+      <Note Number="70" Name="Huuaah!"/>
+      <Note Number="71" Name="Huuaah!"/>
+      <Note Number="72" Name="Uh!+Hit"/>
+      <Note Number="73" Name="Uh!+Hit"/>
+      <Note Number="74" Name="Uh!+Hit"/>
+      <Note Number="75" Name="Uh!+Hit"/>
+      <Note Number="76" Name="Uh!+Hit"/>
+      <Note Number="77" Name="Uh!+Hit"/>
+      <Note Number="78" Name="Uh!+Hit"/>
+      <Note Number="79" Name="Uh!+Hit"/>
+      <Note Number="80" Name="Uh!+Hit"/>
+      <Note Number="81" Name="Uh!+Hit"/>
+      <Note Number="82" Name="Uh!+Hit"/>
+      <Note Number="83" Name="Uh!+Hit"/>
+      <Note Number="84" Name="Uh!+Hit"/>
+    </NoteNameList>
+    <ControlNameList Name="Controls">
+      <Control Type="7bit" Number="1" Name="Modulation"/>
+      <Control Type="7bit" Number="6" Name="Data Entry MSB"/>
+      <Control Type="7bit" Number="7" Name="Volume"/>
+      <Control Type="7bit" Number="10" Name="Pan"/>
+      <Control Type="7bit" Number="11" Name="Expression"/>
+      <Control Type="7bit" Number="64" Name="Sustain"/>
+      <Control Type="7bit" Number="71" Name="Harmonic Content"/>
+      <Control Type="7bit" Number="72" Name="Release Time"/>
+      <Control Type="7bit" Number="73" Name="Attack Time"/>
+      <Control Type="7bit" Number="74" Name="Brightness"/>
+      <Control Type="7bit" Number="84" Name="Portamento Control"/>
+      <Control Type="7bit" Number="91" Name="Reverb Depth"/>
+      <Control Type="7bit" Number="93" Name="Chorus Depth"/>
+      <Control Type="7bit" Number="96" Name="RPN Increment"/>
+      <Control Type="7bit" Number="97" Name="RPN Decrement"/>
+      <Control Type="7bit" Number="100" Name="RPN LSB"/>
+      <Control Type="7bit" Number="101" Name="RPN MSB"/>
+    </ControlNameList>
+  </MasterDeviceNames>
+</MIDINameDocument>
